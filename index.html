@@ -1,0 +1,576 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Ayoub Lafdili · Full-Stack Developer</title>
+  <meta name="description" content="Ayoub Lafdili, full-stack developer from 1337 (42 Network) with an interest in backend systems and automation. Real-time apps with Node.js, WebSockets and React, microservices with Docker, workflows with n8n.">
+  <meta property="og:title" content="Ayoub Lafdili · Full-Stack Developer">
+  <meta property="og:description" content="Real-time apps with Node.js, WebSockets and React. Microservices with Docker. Automation with n8n.">
+  <meta property="og:image" content="https://github.com/AyoubLafdili.png">
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+  <script>
+    try { var t = localStorage.getItem('theme'); if (t) document.documentElement.dataset.theme = t; } catch (e) {}
+  </script>
+</head>
+<body>
+
+<!-- Icons reused across the page -->
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="i-github" viewBox="0 0 24 24"><path fill="currentColor" d="M12 .5a11.5 11.5 0 0 0-3.6 22.4c.6.1.8-.3.8-.6v-2c-3.2.7-3.9-1.5-3.9-1.5-.5-1.3-1.3-1.7-1.3-1.7-1.1-.7.1-.7.1-.7 1.2.1 1.8 1.2 1.8 1.2 1 1.8 2.8 1.3 3.5 1 .1-.8.4-1.3.7-1.6-2.6-.3-5.3-1.3-5.3-5.7 0-1.3.5-2.3 1.2-3.1-.1-.3-.5-1.5.1-3.1 0 0 1-.3 3.2 1.2a11 11 0 0 1 5.8 0c2.2-1.5 3.2-1.2 3.2-1.2.6 1.6.2 2.8.1 3.1.8.8 1.2 1.8 1.2 3.1 0 4.4-2.7 5.4-5.3 5.7.4.4.8 1.1.8 2.2v3.3c0 .3.2.7.8.6A11.5 11.5 0 0 0 12 .5z"/></symbol>
+  <symbol id="i-linkedin" viewBox="0 0 24 24"><path fill="currentColor" d="M18.34 18.34h-2.67v-4.18c0-1-.02-2.28-1.39-2.28-1.39 0-1.6 1.08-1.6 2.2v4.26h-2.67V9.75h2.56v1.17h.04c.36-.67 1.23-1.39 2.53-1.39 2.7 0 3.2 1.78 3.2 4.09v4.72zM7 8.57a1.55 1.55 0 1 1 0-3.1 1.55 1.55 0 0 1 0 3.1zm1.34 9.77H5.67V9.75h2.67v8.59zM19.67 3H4.33C3.6 3 3 3.58 3 4.3v15.4c0 .72.6 1.3 1.33 1.3h15.34c.73 0 1.33-.58 1.33-1.3V4.3C21 3.58 20.4 3 19.67 3z"/></symbol>
+  <symbol id="i-mail" viewBox="0 0 24 24"><path fill="currentColor" d="m18.73 5.41-1.28 1L12 10.46 6.55 6.37l-1.28-1A2 2 0 0 0 2 7.05v11.59A1.36 1.36 0 0 0 3.36 20h3.19v-7.72L12 16.37l5.45-4.09V20h3.19A1.36 1.36 0 0 0 22 18.64V7.05a2 2 0 0 0-3.27-1.64z"/></symbol>
+  <symbol id="i-phone" viewBox="0 0 24 24"><path fill="currentColor" d="M21 16.42v3.54a1 1 0 0 1-.93 1c-.44.03-.8.04-1.07.04-8.84 0-16-7.16-16-16 0-.28.02-.63.05-1.07A1 1 0 0 1 4.04 3H7.6a.5.5 0 0 1 .5.45l.06.55a13.9 13.9 0 0 0 1.2 4c.1.2.03.44-.15.57l-2.16 1.54a13.05 13.05 0 0 0 6.85 6.84l1.54-2.15a.46.46 0 0 1 .57-.15 13.9 13.9 0 0 0 4 1.2l.55.07a.5.5 0 0 1 .45.5z"/></symbol>
+  <symbol id="i-heart" viewBox="0 0 24 24"><path fill="currentColor" d="M16.5 3C19.54 3 22 5.5 22 9c0 7-7.5 11-10 12.5C9.5 20 2 16 2 9c0-3.5 2.5-6 5.5-6C9.36 3 11 4 12 5c1-1 2.64-2 4.5-2zm-3.57 15.6c.89-.55 1.68-1.1 2.43-1.7C18.33 14.53 20 11.94 20 9c0-2.36-1.54-4-3.5-4-1.08 0-2.24.57-3.09 1.41L12 7.83l-1.41-1.42C9.74 5.57 8.58 5 7.5 5 5.56 5 4 6.66 4 9c0 2.94 1.67 5.53 4.65 7.9.74.6 1.53 1.15 2.42 1.7l.93.58.93-.58z"/></symbol>
+  <symbol id="i-heart-fill" viewBox="0 0 24 24"><path fill="currentColor" d="M16.5 3C19.54 3 22 5.5 22 9c0 7-7.5 11-10 12.5C9.5 20 2 16 2 9c0-3.5 2.5-6 5.5-6C9.36 3 11 4 12 5c1-1 2.64-2 4.5-2z"/></symbol>
+  <symbol id="i-download" viewBox="0 0 24 24"><path fill="currentColor" d="M3 19h18v2H3v-2zm10-5.83 6.07-6.07 1.42 1.41L12 17 3.52 8.52 4.93 7.1 11 13.17V2h2v11.17z"/></symbol>
+  <symbol id="i-eye" viewBox="0 0 24 24"><path fill="currentColor" d="M12 3c5.39 0 9.88 3.88 10.82 9-.94 5.12-5.43 9-10.82 9S2.12 17.12 1.18 12C2.12 6.88 6.61 3 12 3zm0 16a9 9 0 0 0 8.78-7 9 9 0 0 0-17.56 0A9 9 0 0 0 12 19zm0-2.5a4.5 4.5 0 1 1 0-9 4.5 4.5 0 0 1 0 9zm0-2a2.5 2.5 0 1 0 0-5 2.5 2.5 0 0 0 0 5z"/></symbol>
+  <symbol id="i-file" viewBox="0 0 24 24"><path fill="currentColor" d="M21 8v12.99A1 1 0 0 1 20.01 22H3.99A.99.99 0 0 1 3 21.01V2.99C3 2.45 3.45 2 4 2h12.99L21 8zm-2 1h-5V4H5v16h14V9zM8 7h3v2H8V7zm0 4h8v2H8v-2zm0 4h8v2H8v-2z"/></symbol>
+</svg>
+
+<!-- NAV: centered floating pill on desktop (shrinks on scroll), bottom tab bar on mobile -->
+<header class="nav" id="mainNav">
+  <nav class="nav-links" aria-label="Main">
+    <a href="#home" class="active">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M21 20a1 1 0 0 1-1 1H4a1 1 0 0 1-1-1V9.49a1 1 0 0 1 .39-.79l8-6.22a1 1 0 0 1 1.22 0l8 6.22a1 1 0 0 1 .39.79V20zm-2-1V9.98l-7-5.45-7 5.45V19h14z"/></svg>
+      <span>Home</span></a>
+    <a href="#featured">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="m12 18.26-7.05 3.95 1.57-7.93L.59 8.79l8.03-.95L12 .5l3.39 7.34 8.02.95-5.93 5.49 1.57 7.93L12 18.26zm0-2.29 4.25 2.38-.95-4.78 3.58-3.31-4.84-.57L12 5.27 9.96 9.69l-4.84.57 3.58 3.31-.95 4.78L12 15.97z"/></svg>
+      <span>Featured</span></a>
+    <a href="#projects">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M4 5v14h16V7h-8.41l-2-2H4zm8.41 0H21a1 1 0 0 1 1 1v14a1 1 0 0 1-1 1H3a1 1 0 0 1-1-1V4a1 1 0 0 1 1-1h7.41l2 2z"/></svg>
+      <span>Projects</span></a>
+    <a href="#skills">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="m24 12-5.66 5.66-1.41-1.42L21.17 12l-4.24-4.24 1.41-1.42L24 12zM2.83 12l4.24 4.24-1.41 1.42L0 12l5.66-5.66 1.41 1.42L2.83 12zm6.96 9H7.66l6.55-18h2.13L9.79 21z"/></svg>
+      <span>Skills</span></a>
+    <a href="#resume">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M21 8v12.99A1 1 0 0 1 20.01 22H3.99A.99.99 0 0 1 3 21.01V2.99C3 2.45 3.45 2 4 2h12.99L21 8zm-2 1h-5V4H5v16h14V9zM8 7h3v2H8V7zm0 4h8v2H8v-2zm0 4h8v2H8v-2z"/></svg>
+      <span>Resume</span></a>
+    <a href="#contact">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M21.73 2.96 16.27 22.04c-.15.53-.47.55-.71.07L11 13 1.92 9.37c-.5-.2-.5-.51.04-.69L21.04 2.32c.53-.18.84.12.69.64zm-2.7 2.14L6.81 9.17l5.64 2.26 3.04 6.08 3.54-12.41z"/></svg>
+      <span>Contact</span></a>
+  </nav>
+    <button class="theme-toggle" id="themeToggle" aria-label="Toggle color theme">
+      <svg class="i-sun" viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><circle cx="12" cy="12" r="4" fill="none" stroke="currentColor" stroke-width="2"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+      <svg class="i-moon" viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></svg>
+    </button>
+</header>
+
+<main>
+
+  <!-- HERO -->
+  <section id="home" class="hero wrap">
+    <div class="hero-text">
+      <p class="eyebrow"><span class="dot"></span> Open to internships · Backend · Full-Stack · Automation</p>
+      <h1>Ayoub Lafdili</h1>
+      <p class="role">Full-Stack Developer · Backend &amp; Automation</p>
+      <p class="lead">
+        I build <strong>real-time applications</strong> with <strong>Node.js</strong>, <strong>WebSockets</strong>
+        and <strong>React</strong>. My latest one is an event-driven chat service I designed and shipped as a
+        microservice with <strong>Docker</strong>. I care about backend systems and <strong>automation</strong>,
+        and I learned it all from the ground up: C, Unix, sockets, containers.
+      </p>
+      <div class="cta">
+        <a class="btn btn-primary" href="#featured">See my featured work</a>
+        <a class="btn btn-ghost" href="assets/Lafdili_Ayoub_RESUME.pdf" download>
+          <svg width="18" height="18" aria-hidden="true"><use href="#i-download"/></svg>
+          Resume
+        </a>
+        <div class="hero-icons">
+          <a class="icon-link" href="https://github.com/AyoubLafdili" target="_blank" rel="noopener" aria-label="GitHub" data-tip="GitHub"><svg><use href="#i-github"/></svg></a>
+          <a class="icon-link" href="https://www.linkedin.com/in/ayoub-lafdili" target="_blank" rel="noopener" aria-label="LinkedIn" data-tip="LinkedIn"><svg><use href="#i-linkedin"/></svg></a>
+          <a class="icon-link" href="mailto:ayoublfdili@gmail.com" aria-label="Email" data-tip="Email"><svg><use href="#i-mail"/></svg></a>
+        </div>
+      </div>
+      <ul class="stats" aria-label="At a glance">
+        <li><b>11</b><span>shipped projects</span></li>
+        <li><b>4</b><span>team projects</span></li>
+        <li><b>C · C++ · JS / TS</b><span>main languages</span></li>
+      </ul>
+    </div>
+
+    <div class="terminal" aria-hidden="true">
+      <div class="term-bar"><i></i><i></i><i></i><span>~/ayoub</span></div>
+      <pre class="term-body"><span class="p">$</span> whoami
+<span class="o">ayoub.lafdili · full-stack developer</span>
+
+<span class="p">$</span> cat focus.txt
+<span class="o">backend systems &amp; real-time apps</span>
+<span class="o">automation workflows (n8n)</span>
+<span class="o">docker &amp; microservices</span>
+
+<span class="p">$</span> ls ~/projects
+<span class="d">ft_transcendence/</span>  <span class="d">ft_irc/</span>     <span class="d">inception/</span>
+<span class="d">minishell/</span>         <span class="d">pipex/</span>      <span class="d">philosophers/</span>
+<span class="d">cub3D/</span>             <span class="d">so_long/</span>    <span class="d">push_swap/</span>
+<span class="d">cpp_modules/</span>       <span class="d">libft/</span>
+
+<span class="p">$</span> <span class="cursor"></span></pre>
+    </div>
+  </section>
+
+  <!-- TECH MARQUEE (moves right to left) -->
+  <div class="marquee" aria-label="Technologies I have used">
+    <div class="marquee-track">
+      <ul class="marquee-list">
+        <li><img src="assets/tech/javascript.svg" alt="" width="26" height="26"><span>JavaScript</span></li>
+        <li><img src="assets/tech/typescript.svg" alt="" width="26" height="26"><span>TypeScript</span></li>
+        <li><img src="assets/tech/react.svg" alt="" width="26" height="26"><span>React</span></li>
+        <li><img src="assets/tech/tailwindcss.svg" alt="" width="26" height="26"><span>Tailwind CSS</span></li>
+        <li><img src="assets/tech/html5.svg" alt="" width="26" height="26"><span>HTML5</span></li>
+        <li><img src="assets/tech/css3.svg" alt="" width="26" height="26"><span>CSS3</span></li>
+        <li><img src="assets/tech/nodejs.svg" alt="" width="26" height="26"><span>Node.js</span></li>
+        <li><img src="assets/tech/fastify.svg" alt="" width="26" height="26" class="ink"><span>Fastify</span></li>
+        <li><img src="assets/tech/sqlite.svg" alt="" width="26" height="26"><span>SQLite</span></li>
+        <li><img src="assets/tech/mysql.svg" alt="" width="26" height="26"><span>MySQL</span></li>
+        <li><img src="assets/tech/n8n.svg" alt="" width="26" height="26"><span>n8n</span></li>
+        <li><img src="assets/tech/docker.svg" alt="" width="26" height="26"><span>Docker</span></li>
+        <li><img src="assets/tech/nginx.svg" alt="" width="26" height="26"><span>NGINX</span></li>
+        <li><img src="assets/tech/git.svg" alt="" width="26" height="26"><span>Git</span></li>
+        <li><img src="assets/tech/figma.svg" alt="" width="26" height="26"><span>Figma</span></li>
+        <li><img src="assets/tech/c.svg" alt="" width="26" height="26"><span>C</span></li>
+        <li><img src="assets/tech/cplusplus.svg" alt="" width="26" height="26"><span>C++</span></li>
+        <li><img src="assets/tech/mariadb.svg" alt="" width="26" height="26"><span>MariaDB</span></li>
+        <li><img src="assets/tech/wordpress.svg" alt="" width="26" height="26"><span>WordPress</span></li>
+        <li><img src="assets/tech/linux.svg" alt="" width="26" height="26"><span>Linux</span></li>
+        <li><img src="assets/tech/bash.svg" alt="" width="26" height="26"><span>Bash</span></li>
+        <li><img src="assets/tech/vitejs.svg" alt="" width="26" height="26"><span>Vite</span></li>
+        <li><img src="assets/tech/redis.svg" alt="" width="26" height="26"><span>Redis</span></li>
+      </ul>
+      <!-- script.js clones the list here for a seamless loop -->
+    </div>
+  </div>
+
+  <!-- FEATURED -->
+  <section id="featured" class="section wrap">
+    <div class="section-head">
+      <p class="kicker">01 / Featured project</p>
+      <h2>ft_transcendence: a real-time gaming platform</h2>
+      <p class="sub">
+        Final 1337 Common Core project, built by a team of five. Players play Pong and Chess online,
+        join tournaments, add friends and chat in real time. Each domain is a separate microservice
+        behind an NGINX reverse proxy, and everything runs in Docker.
+      </p>
+    </div>
+
+    <div class="feature">
+      <div class="feature-role">
+        <span class="badge-role">My role · Full-Stack Developer, Chat Service</span>
+        <h3>I designed and built the real-time, event-driven chat service, from the database to the UI.</h3>
+        <p>
+          I owned the whole feature end to end: the backend microservice, its WebSocket protocol,
+          the database, the integration with the other services, and the React chat interface
+          the players use.
+        </p>
+
+        <div class="split">
+          <div>
+            <h4><span class="tag">Backend</span> chat-server</h4>
+            <ul class="checks">
+              <li>Fastify service with <b>WebSockets</b> for instant two-way messaging</li>
+              <li>Live <b>online / offline presence</b>: users subscribe only to the people they care about</li>
+              <li><b>SQLite</b> storage (better-sqlite3) for conversations, messages and blocks</li>
+              <li><b>Unread counters</b> and last message per conversation</li>
+              <li>Every request checked against <b>JSON schemas</b> (AJV)</li>
+              <li><b>Dockerized</b> the service and plugged it into the platform as a <b>microservice</b></li>
+              <li><b>Cookie auth</b> verified against the identity service on each request</li>
+              <li>Messages to offline users forwarded to the <b>notification service</b></li>
+              <li><b>Block users</b>, friends-only messaging, invite a friend to a match</li>
+            </ul>
+          </div>
+          <div>
+            <h4><span class="tag">Frontend</span> chat UI</h4>
+            <ul class="checks">
+              <li><b>React 19 + TypeScript</b> chat page: contacts, conversations, messages</li>
+              <li>Custom hooks: <code>useWebsocket</code>, <code>usePresence</code>, <code>useWsRequest</code></li>
+              <li>Live presence dots and in-app notifications</li>
+              <li>Fixed <b>multi-tab / multi-login</b> issues in the connection logic</li>
+              <li>Responsive layout with a dedicated mobile view (Tailwind CSS)</li>
+              <li>Integrated the backend <b>REST APIs</b> and WebSocket events with the UI</li>
+              <li>Empty, loading and error states for every panel</li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="chips">
+          <span>Node.js</span><span>Fastify</span><span>WebSocket</span><span>SQLite</span><span>AJV</span>
+          <span>React 19</span><span>TypeScript</span><span>Zustand</span><span>Tailwind CSS</span><span>Vite</span>
+          <span>REST APIs</span><span>Docker</span><span>NGINX</span><span>Git</span><span>Figma</span><span>Microservices</span>
+        </div>
+
+        <div class="links">
+          <a class="btn btn-primary" href="https://github.com/Om7gh/Chess_Pong_Gaming_Plateform" target="_blank" rel="noopener">View repository →</a>
+        </div>
+      </div>
+
+      <figure class="arch" aria-labelledby="archcap">
+        <svg viewBox="0 0 440 470" role="img" aria-label="Architecture: browser to NGINX to five microservices; chat service highlighted">
+          <defs>
+            <marker id="ah" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+              <path d="M0 0L10 5L0 10z" class="arrow-head"/>
+            </marker>
+          </defs>
+
+          <rect x="120" y="10" width="200" height="54" rx="10" class="box"/>
+          <text x="220" y="34" class="t-title">Browser</text>
+          <text x="220" y="52" class="t-sub">React 19 · TypeScript</text>
+
+          <line x1="220" y1="64" x2="220" y2="98" class="edge" marker-end="url(#ah)"/>
+          <text x="232" y="86" class="t-edge" text-anchor="start">HTTPS · WSS</text>
+
+          <rect x="120" y="100" width="200" height="48" rx="10" class="box"/>
+          <text x="220" y="122" class="t-title">NGINX</text>
+          <text x="220" y="139" class="t-sub">reverse proxy · TLS</text>
+
+          <path d="M220 148 V170 H60 V196" class="edge" marker-end="url(#ah)"/>
+          <path d="M220 170 H380 V196" class="edge" marker-end="url(#ah)"/>
+          <path d="M220 148 V196" class="edge" marker-end="url(#ah)"/>
+
+          <rect x="10" y="198" width="100" height="48" rx="10" class="box"/>
+          <text x="60" y="220" class="t-title">identity</text>
+          <text x="60" y="236" class="t-sub">auth · users</text>
+
+          <rect x="170" y="198" width="100" height="48" rx="10" class="box"/>
+          <text x="220" y="220" class="t-title">pong</text>
+          <text x="220" y="236" class="t-sub">game server</text>
+
+          <rect x="330" y="198" width="100" height="48" rx="10" class="box"/>
+          <text x="380" y="220" class="t-title">chess</text>
+          <text x="380" y="236" class="t-sub">game server</text>
+
+          <path d="M120 170 V290" class="edge edge-hot" marker-end="url(#ah)"/>
+
+          <rect x="40" y="292" width="200" height="104" rx="12" class="box box-hot"/>
+          <text x="140" y="316" class="t-title t-hot">chat</text>
+          <text x="140" y="334" class="t-sub">Fastify · WebSocket</text>
+          <text x="140" y="350" class="t-sub">presence · unread · blocks</text>
+          <rect x="70" y="362" width="140" height="22" rx="6" class="pill-hot"/>
+          <text x="140" y="377" class="t-pill">built by me</text>
+
+          <rect x="70" y="420" width="140" height="40" rx="8" class="box"/>
+          <text x="140" y="445" class="t-title">SQLite</text>
+          <line x1="140" y1="396" x2="140" y2="418" class="edge edge-hot" marker-end="url(#ah)"/>
+
+          <path d="M60 292 V248" class="edge edge-hot" marker-end="url(#ah)"/>
+          <text x="18" y="276" class="t-edge" text-anchor="start">auth</text>
+
+          <rect x="290" y="318" width="140" height="52" rx="10" class="box"/>
+          <text x="360" y="340" class="t-title">notification</text>
+          <text x="360" y="357" class="t-sub">offline alerts</text>
+          <line x1="240" y1="344" x2="288" y2="344" class="edge edge-hot" marker-end="url(#ah)"/>
+        </svg>
+        <figcaption id="archcap">Microservices behind NGINX. The highlighted path is the service I built.</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <!-- PROJECTS -->
+  <section id="projects" class="section wrap">
+    <div class="section-head">
+      <p class="kicker">02 / Projects</p>
+      <h2>Everything else I've built</h2>
+      <p class="sub">Grouped by area. Every project below was built from scratch and passed peer evaluation at 1337.</p>
+    </div>
+
+    <div class="filters" role="tablist" aria-label="Filter projects">
+      <button class="filter is-active" data-filter="all" role="tab" aria-selected="true">All</button>
+      <button class="filter" data-filter="web" role="tab" aria-selected="false">Web &amp; DevOps</button>
+      <button class="filter" data-filter="net" role="tab" aria-selected="false">Systems &amp; Networking</button>
+      <button class="filter" data-filter="gfx" role="tab" aria-selected="false">Graphics &amp; Games</button>
+      <button class="filter" data-filter="algo" role="tab" aria-selected="false">Algorithms &amp; Languages</button>
+    </div>
+
+    <div class="grid" id="projectGrid">
+
+      <article class="card" data-cat="web">
+        <div class="card-top"><span class="cat">Web &amp; DevOps</span><span class="team solo">Solo</span></div>
+        <h3>inception</h3>
+        <p>A web infrastructure built with Docker Compose: NGINX (TLS 1.3), WordPress with PHP-FPM and MariaDB, each in its own container built from my own Dockerfiles.</p>
+        <ul class="mini">
+          <li>One Compose file runs the whole stack; custom Dockerfile per service</li>
+          <li>Env variables, secrets, persistent volumes and container networking</li>
+          <li>Bonus: Redis cache, FTP, Adminer, MailHog, static site</li>
+        </ul>
+        <div class="chips sm"><span>Docker</span><span>Compose</span><span>NGINX</span><span>MariaDB</span><span>TLS</span></div>
+        <a class="card-link" href="https://github.com/AyoubLafdili/inception" target="_blank" rel="noopener">Repository →</a>
+      </article>
+
+      <article class="card" data-cat="net">
+        <div class="card-top"><span class="cat">Systems &amp; Networking</span><span class="team">Team of 3</span></div>
+        <h3>ft_irc</h3>
+        <p>An IRC server in C++98 that handles many clients in one process with <code>epoll</code>, with channels, operators, modes and a bot.</p>
+        <ul class="mini">
+          <li><b>My part:</b> the chat server core and command handling</li>
+          <li>Concurrent clients with I/O multiplexing (<code>epoll</code>)</li>
+          <li>Message broadcasting to channels and private messages</li>
+          <li>Built the <code>SERVICE</code> command and service clients</li>
+        </ul>
+        <div class="chips sm"><span>C++98</span><span>TCP sockets</span><span>epoll</span><span>RFC protocol</span></div>
+        <a class="card-link" href="https://github.com/aaitelka/irc" target="_blank" rel="noopener">Repository →</a>
+      </article>
+
+      <article class="card" data-cat="net">
+        <div class="card-top"><span class="cat">Systems &amp; Networking</span><span class="team">Team of 2</span></div>
+        <h3>minishell</h3>
+        <p>A Bash-like shell in C: prompt with history, quotes, variables, pipes, redirections, here-docs, built-ins and signals.</p>
+        <ul class="mini">
+          <li><b>My part:</b> lexer and parser, here-docs, execution</li>
+          <li>Pipes and redirections with <code>fork</code>, <code>execve</code>, <code>dup2</code></li>
+        </ul>
+        <div class="chips sm"><span>C</span><span>Parsing</span><span>Processes</span><span>Signals</span></div>
+        <a class="card-link" href="https://github.com/AyoubLafdili/minishell" target="_blank" rel="noopener">Repository →</a>
+      </article>
+
+      <article class="card" data-cat="net">
+        <div class="card-top"><span class="cat">Systems &amp; Networking</span><span class="team solo">Solo</span></div>
+        <h3>philosophers</h3>
+        <p>The dining philosophers problem, solved twice: with threads and mutexes, then with processes and named semaphores.</p>
+        <ul class="mini">
+          <li>No deadlocks and no data races</li>
+          <li>Precise timing, to the millisecond</li>
+        </ul>
+        <div class="chips sm"><span>C</span><span>pthreads</span><span>Mutexes</span><span>Semaphores</span></div>
+        <a class="card-link" href="https://github.com/AyoubLafdili/philosophers" target="_blank" rel="noopener">Repository →</a>
+      </article>
+
+      <article class="card" data-cat="net">
+        <div class="card-top"><span class="cat">Systems &amp; Networking</span><span class="team solo">Solo</span></div>
+        <h3>pipex</h3>
+        <p>Rebuilds shell pipelines in C: <code>&lt; in cmd1 | cmd2 &gt; out</code>, with any number of commands and <code>here_doc</code> mode.</p>
+        <ul class="mini">
+          <li>Command lookup through <code>PATH</code></li>
+          <li>Shell-accurate error handling</li>
+        </ul>
+        <div class="chips sm"><span>C</span><span>pipe</span><span>fork</span><span>execve</span></div>
+        <a class="card-link" href="https://github.com/AyoubLafdili/pipex" target="_blank" rel="noopener">Repository →</a>
+      </article>
+
+      <article class="card" data-cat="gfx">
+        <div class="card-top"><span class="cat">Graphics &amp; Games</span><span class="team">Team of 2</span></div>
+        <h3>cub3D</h3>
+        <p>A first-person 3D maze rendered in real time with raycasting, in C with MLX42.</p>
+        <ul class="mini">
+          <li><b>My part:</b> raycasting, rendering, movement</li>
+          <li>Doors, minimap and mouse look (bonus)</li>
+        </ul>
+        <div class="chips sm"><span>C</span><span>Raycasting</span><span>Trigonometry</span><span>MLX42</span></div>
+        <a class="card-link" href="https://github.com/AyoubLafdili/cube3D" target="_blank" rel="noopener">Repository →</a>
+      </article>
+
+      <article class="card" data-cat="gfx">
+        <div class="card-top"><span class="cat">Graphics &amp; Games</span><span class="team solo">Solo</span></div>
+        <h3>so_long</h3>
+        <p>A 2D game in C: collect every item, reach the exit and avoid the patrolling enemies.</p>
+        <ul class="mini">
+          <li>Map validation with flood fill</li>
+          <li>Animated sprites and on-screen move counter</li>
+        </ul>
+        <div class="chips sm"><span>C</span><span>MLX42</span><span>Flood fill</span></div>
+        <a class="card-link" href="https://github.com/AyoubLafdili/so_long" target="_blank" rel="noopener">Repository →</a>
+      </article>
+
+      <article class="card" data-cat="algo">
+        <div class="card-top"><span class="cat">Algorithms &amp; Languages</span><span class="team solo">Solo</span></div>
+        <h3>push_swap</h3>
+        <p>Sorts a stack of integers with two stacks and a limited set of operations, using as few moves as possible.</p>
+        <ul class="mini">
+          <li>Cost-based algorithm: always take the cheapest move</li>
+          <li>Bonus: a <code>checker</code> that verifies any solution</li>
+        </ul>
+        <div class="chips sm"><span>C</span><span>Algorithms</span><span>Linked lists</span></div>
+        <a class="card-link" href="https://github.com/AyoubLafdili/push_swap" target="_blank" rel="noopener">Repository →</a>
+      </article>
+
+      <article class="card" data-cat="algo">
+        <div class="card-top"><span class="cat">Algorithms &amp; Languages</span><span class="team solo">Solo</span></div>
+        <h3>CPP Modules</h3>
+        <p>Ten modules of C++98: classes, the Orthodox Canonical Form, inheritance, polymorphism, exceptions, templates and the STL.</p>
+        <ul class="mini">
+          <li>From C to object-oriented design</li>
+          <li>Picking the right STL container for each problem</li>
+        </ul>
+        <div class="chips sm"><span>C++98</span><span>OOP</span><span>Templates</span><span>STL</span></div>
+        <a class="card-link" href="https://github.com/AyoubLafdili/cpp" target="_blank" rel="noopener">Repository →</a>
+      </article>
+
+      <article class="card" data-cat="algo">
+        <div class="card-top"><span class="cat">Algorithms &amp; Languages</span><span class="team solo">Solo</span></div>
+        <h3>libft</h3>
+        <p>My own C standard library, rewritten from scratch and reused in every C project that followed.</p>
+        <ul class="mini">
+          <li>String, memory and linked-list functions</li>
+          <li>Built as a static library with a Makefile</li>
+        </ul>
+        <div class="chips sm"><span>C</span><span>Memory</span><span>Make</span></div>
+        <a class="card-link" href="https://github.com/AyoubLafdili/own_lib" target="_blank" rel="noopener">Repository →</a>
+      </article>
+
+    </div>
+
+    <a class="more-pill" href="https://github.com/AyoubLafdili?tab=repositories" target="_blank" rel="noopener">
+      More projects on <svg width="20" height="20" aria-hidden="true"><use href="#i-github"/></svg> GitHub
+    </a>
+  </section>
+
+  <!-- SKILLS -->
+  <section id="skills" class="section wrap">
+    <div class="section-head">
+      <p class="kicker">03 / Skills</p>
+      <h2>What I work with</h2>
+    </div>
+    <div class="skills">
+      <div class="skill">
+        <h3><img src="assets/tech/react.svg" alt="" width="20" height="20"> Frontend</h3>
+        <p>Interfaces that react to live data.</p>
+        <div class="chips"><span>JavaScript</span><span>TypeScript</span><span>React</span><span>Tailwind CSS</span><span>HTML</span><span>CSS</span><span>Figma</span></div>
+      </div>
+      <div class="skill">
+        <h3><img src="assets/tech/nodejs.svg" alt="" width="20" height="20"> Backend</h3>
+        <p>Real-time services and APIs.</p>
+        <div class="chips"><span>Node.js</span><span>Fastify</span><span>WebSockets</span><span>REST APIs</span><span>JSON Schema</span></div>
+      </div>
+      <div class="skill">
+        <h3><img src="assets/tech/sqlite.svg" alt="" width="20" height="20"> Database</h3>
+        <p>Relational storage for app data.</p>
+        <div class="chips"><span>SQLite</span><span>MySQL</span><span>MariaDB</span><span>SQL</span></div>
+      </div>
+      <div class="skill skill-hl">
+        <h3><img src="assets/tech/n8n.svg" alt="" width="20" height="20"> DevOps &amp; Automation</h3>
+        <p>Automated workflows with n8n, containerized services, reverse proxies.</p>
+        <div class="chips"><span>n8n</span><span>Docker</span><span>Docker Compose</span><span>NGINX</span><span>TLS</span><span>Git</span></div>
+      </div>
+      <div class="skill">
+        <h3><img src="assets/tech/c.svg" alt="" width="20" height="20"> Other languages &amp; systems</h3>
+        <p>Where I learned how computers really work.</p>
+        <div class="chips"><span>C</span><span>C++</span><span>Bash</span><span>Sockets</span><span>epoll</span><span>Threads</span><span>Linux</span></div>
+      </div>
+      <div class="skill">
+        <h3><img src="assets/tech/git.svg" alt="" width="20" height="20"> Ways of working</h3>
+        <p>Habits from 1337's peer-to-peer model.</p>
+        <div class="chips"><span>Peer code review</span><span>Pull-request workflow</span><span>Team projects</span><span>Reading specs (RFCs)</span></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ABOUT -->
+  <section id="about" class="section wrap about">
+    <div class="section-head">
+      <p class="kicker">04 / About</p>
+      <h2>How I learned to build software</h2>
+    </div>
+    <div class="about-grid">
+      <p>
+        I trained at <b>1337 Coding School</b>, part of the <b>42 Network</b>. There are no teachers or lectures:
+        you learn by building projects, and every project is graded by other students who read your
+        code and question your choices. That taught me to read documentation and specs, debug on my own,
+        and explain my code clearly.
+      </p>
+      <p>
+        I started with C and Unix: memory, processes, file descriptors and threads. Then I moved to C++
+        and networking, then containers, and finally full-stack web. Today I'm most interested in
+        backend systems and automation, from real-time services to n8n workflows. I like understanding how
+        things work underneath, and I bring that to every layer I touch, from a socket loop to a React hook.
+      </p>
+    </div>
+  </section>
+
+  <!-- RESUME -->
+  <section id="resume" class="section wrap">
+    <div class="section-head">
+      <p class="kicker">05 / Resume</p>
+      <h2>Resume at a glance</h2>
+      <p class="sub">The short version of my background. The full one-page resume is ready to view or download.</p>
+    </div>
+
+    <div class="resume">
+      <div class="resume-cols">
+        <div class="r-block">
+          <h3>Education</h3>
+          <ol class="timeline">
+            <li>
+              <span class="t-date">10/2023 – Present</span>
+              <b>1337 Coding School · 42 Network</b>
+              <span class="t-meta">Khouribga, Morocco</span>
+              <p>Common Core completed. Project-based software engineering curriculum, graded by peer review.</p>
+            </li>
+          </ol>
+        </div>
+
+        <div class="r-block">
+          <h3>Certificates</h3>
+          <ul class="cert-list">
+            <li><span class="cert-icon">✓</span>Deep JavaScript Foundations, v3</li>
+            <li><span class="cert-icon">✓</span>The Hard Parts of Servers &amp; Node.js</li>
+          </ul>
+
+          <h3 class="r-gap">Languages</h3>
+          <ul class="lang-list">
+            <li><span>Arabic</span><span class="lvl"><i style="--w:100%"></i></span><em>Native</em></li>
+            <li><span>English</span><span class="lvl"><i style="--w:80%"></i></span><em>Professional</em></li>
+            <li><span>French</span><span class="lvl"><i style="--w:35%"></i></span><em>Basic</em></li>
+          </ul>
+        </div>
+      </div>
+
+      <aside class="resume-card">
+        <div class="doc">
+          <svg class="doc-icon" aria-hidden="true"><use href="#i-file"/></svg>
+          <div>
+            <b>Lafdili_Ayoub_RESUME.pdf</b>
+            <span>1 page · PDF · 67 KB</span>
+          </div>
+        </div>
+        <p>Full-Stack Developer. Looking for a backend, automation or full-stack internship.</p>
+        <div class="resume-actions">
+          <a class="btn btn-primary" href="assets/Lafdili_Ayoub_RESUME.pdf" download>
+            <svg width="18" height="18" aria-hidden="true"><use href="#i-download"/></svg> Download
+          </a>
+          <a class="btn btn-ghost" href="assets/Lafdili_Ayoub_RESUME.pdf" target="_blank" rel="noopener">
+            <svg width="18" height="18" aria-hidden="true"><use href="#i-eye"/></svg> View
+          </a>
+        </div>
+      </aside>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section id="contact" class="section wrap">
+    <div class="contact">
+      <div>
+        <p class="kicker">06 / Contact</p>
+        <h2>Let's build something.</h2>
+        <p class="sub">I'm looking for a backend, automation or full-stack internship. Pick the channel you prefer.</p>
+      </div>
+      <div class="contact-icons">
+        <a class="contact-tile" href="https://github.com/AyoubLafdili" target="_blank" rel="noopener" aria-label="GitHub: AyoubLafdili" data-tip="AyoubLafdili"><svg><use href="#i-github"/></svg></a>
+        <a class="contact-tile" href="https://www.linkedin.com/in/ayoub-lafdili" target="_blank" rel="noopener" aria-label="LinkedIn: ayoub-lafdili" data-tip="in/ayoub-lafdili"><svg><use href="#i-linkedin"/></svg></a>
+        <a class="contact-tile" href="mailto:ayoublfdili@gmail.com" aria-label="Email: ayoublfdili@gmail.com" data-tip="ayoublfdili@gmail.com"><svg><use href="#i-mail"/></svg></a>
+        <a class="contact-tile" href="tel:+212680498444" aria-label="Phone: +212 6 80 49 84 44" data-tip="+212 6 80 49 84 44"><svg><use href="#i-phone"/></svg></a>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="footer">
+  <div class="wrap">
+    <div class="foot-left">
+      <span>© <span id="year">2026</span> Ayoub Lafdili</span>
+      <span class="foot-dim">1337 Coding School · 42 Network</span>
+    </div>
+    <button class="like-btn" id="likeBtn" aria-pressed="false" aria-label="Like this portfolio">
+      <svg class="h-empty" aria-hidden="true"><use href="#i-heart"/></svg>
+      <svg class="h-full" aria-hidden="true"><use href="#i-heart-fill"/></svg>
+      <span><b id="likeCount">0</b> Likes</span>
+    </button>
+  </div>
+</footer>
+
+<script src="config.js"></script>
+<script src="script.js"></script>
+</body>
+</html>
